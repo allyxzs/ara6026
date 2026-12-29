@@ -1,0 +1,10 @@
+name: ara6026
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Housing & Condominium Planner — Apartment and house maintenance planner (ARA 6026, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara6026:
+    main: src/main.cr
